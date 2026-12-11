@@ -63,6 +63,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## History
 
+### 2026-12-10
+
+1. 2dm: Switch to auto-generate data models.
+
 ### 2026-10-09
 
 1. 2rb: Correct the test partial path for Linux compatibility

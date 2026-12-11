@@ -13,7 +13,6 @@ namespace AppCode.Data
 
 // Generator:   CSharpTypedDataModelsGenerator
 // App/Edition: App Ext Radmin/
-// User:        2sic Web-Developer
 using System.Collections.Generic;
 using ToSic.Sxc.Data;
 

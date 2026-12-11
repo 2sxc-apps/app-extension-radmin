@@ -13,7 +13,6 @@ namespace AppCode.Extensions.Radmin.Data
 
 // Generator:   CSharpTypedDataModelsGenerator
 // App/Edition: App Ext Radmin/
-// User:        2sic Web-Developer
 namespace AppCode.Extensions.Radmin.Data
 {
   // This is a generated class for RadminDetails (scope: Extensions.Radmin)

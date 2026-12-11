@@ -13,7 +13,6 @@ namespace AppCode.Extensions.Radmin.Data
 
 // Generator:   CSharpTypedDataModelsGenerator
 // App/Edition: App Ext Radmin/
-// User:        2sic Web-Developer
 using System.Text.Json.Serialization;
 using ToSic.Sxc.Adam;
 
